@@ -12,7 +12,10 @@ Welcome to the webrtc_primer wiki!
 # Video
 
 
-# Library
+# QoS
+* FEC
+* RTX
+* [Congestion Control](rmcat)
 
 
 # Tool
