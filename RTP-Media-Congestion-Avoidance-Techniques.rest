@@ -32,8 +32,8 @@ Receiver side bitrate estimation algorithms
 Other bitrate estimation algorithms
 ============================================
 
-*  draft-ietf-rmcat-coupled-cc: Coupled congestion control for RTP media
-*  draft-ietf-rmcat-sbd: Shared Bottleneck Detection for Coupled Congestion Control for RTP Media
+*  `RFC8699`_: Coupled congestion control for RTP media
+*  `RFC8382`_: Shared Bottleneck Detection for Coupled Congestion Control for RTP Media
 
 Resources
 ======================
@@ -61,3 +61,5 @@ Resources
 .. _RFC8825: https://datatracker.ietf.org/doc/html/rfc8825
 .. _RFC8083: https://datatracker.ietf.org/doc/html/rfc8083
 .. _RFC8888: https://datatracker.ietf.org/doc/html/rfc8888
+.. _RFC8699: https://datatracker.ietf.org/doc/html/rfc8699
+.. _RFC8382: https://datatracker.ietf.org/doc/html/rfc8382
