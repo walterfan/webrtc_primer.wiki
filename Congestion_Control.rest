@@ -37,10 +37,9 @@ Other bitrate estimation algorithms
 
 Resources
 ======================
-* Schemes for Multimedia Congestion Control in RTC (by callstats.io)
-* Bandwidth Estimation in WebRTC (and the new Sender Side BWE)
-* Chrome/Firefox/Licode REMB issue
-* Add RTP header extension transport-wide-cc-02
+* `congestion control for rtp media`_
+
+.. _congestion control for rtp media: https://github.com/walterfan/webrtc_primer/blob/main/doc/refer/congestion_control_for_rtp_media.pdf
 
 
 .. _draft-alvestrand-rmcat-remb: https://datatracker.ietf.org/doc/html/draft-alvestrand-rmcat-remb-03
