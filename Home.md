@@ -15,7 +15,7 @@ Welcome to the webrtc_primer wiki!
 # QoS
 * FEC
 * RTX
-* [Congestion Control](Congestion Control)
+* [Congestion Control](Congestion_Control)
 
 
 # Tool
