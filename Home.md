@@ -2,7 +2,7 @@ Welcome to the webrtc_primer wiki!
 
 # WebRTC Basic
 
-[multiplexing]
+[multiplexing](multiplexing)
 
 # Transport
 
