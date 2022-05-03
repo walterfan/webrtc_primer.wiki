@@ -5,15 +5,27 @@ Welcome to the webrtc_primer wiki!
 * [WebRTC multiplexing](multiplexing)
 
 # Transport
-
+* DTLS
+* SCTP
+* SRTP
+* ICE
+* STUN
+* TURN
 
 # Audio
-
+* Opus
+* g.711
+* g.729
+* Audio Pipeline
 
 # Video
-
+* H.264
+* H.265
+* AV1
+* Video Pipeline
 
 # QoS
+* Jitter Buffer
 * FEC
 * RTX
 * [Congestion Control](Congestion_Control)
