@@ -30,3 +30,9 @@ gclient sync
 cd /opt/webrtc/webrtc-checkout/src
 ./build/install-build-deps.sh
 ```
+
+4) build
+```
+gn gen out/Default
+ninja -C out/Default
+```
