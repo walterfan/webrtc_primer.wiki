@@ -23,3 +23,10 @@ cd webrtc-checkout
 fetch --nohooks webrtc
 gclient sync
 ```
+
+3) Install deps
+
+```
+cd /opt/webrtc/webrtc-checkout/src
+./build/install-build-deps.sh
+```
