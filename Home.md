@@ -3,6 +3,7 @@ Welcome to the webrtc_primer wiki!
 # WebRTC Basic
 * [WebRTC_protocols](webrtc-protocols)
 * [WebRTC multiplexing](multiplexing)
+* [WebRTC FAQ](webrtc-faq)
 
 # Transport
 * DTLS
