@@ -1,6 +1,6 @@
 # Build FAQ
 ## How to build WebRTC library
-see https://webrtc.github.io/webrtc-org/native-code/development/
+see https://webrtc.github.io/webrtc-org/native-code/development/, take ubuntu as example
 
 1) install depot tools
 see http://dev.chromium.org/developers/how-tos/install-depot-tools
