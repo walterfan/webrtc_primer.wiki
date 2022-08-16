@@ -63,9 +63,9 @@ xrdb $HOME/.Xresources
 startxfce4 &
 ```
 3) then start vnc server
+* start it and input vnc password
 
 ```
-# input a vnc password
 vncserver
 ```
 
