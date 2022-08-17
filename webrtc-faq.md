@@ -50,7 +50,7 @@ sudo apt install tightvncserver
 ```
 
 2) make configuration
-
+```
 mv ~/.vnc/xstartup ~/.vnc/xstartup.bak
 vim ~/.vnc/xstartup
 ```
@@ -68,4 +68,8 @@ startxfce4 &
 ```
 vncserver
 ```
+
+4) start server
+
+5) start client via vnc client
 
