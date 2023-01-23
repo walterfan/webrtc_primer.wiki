@@ -2,7 +2,9 @@ Overview
 ======================
 congestion is a state occurring in network layer when the message traffic is so heavy that it slows down network response time.
 
+Congestion control in network layer occurs when a node or link carries data beyond its limit. 
 
+This often leads to the queuing of packets—and in the worst case, loss of packets—as well as a decrease in the network’s Quality of Service (QoS). 
 
 Specifications
 ======================
