@@ -6,6 +6,10 @@ Congestion control in network layer occurs when a node or link carries data beyo
 
 This often leads to the queuing of packets—and in the worst case, loss of packets—as well as a decrease in the network’s Quality of Service (QoS). 
 
+Congestion Control is a mechanism that controls the entry of data packets into the network, enabling a better use of a shared network infrastructure and avoiding congestive collapse. 
+
+Congestive-Avoidance Algorithms (CAA) are implemented at the transport layer as the mechanism to avoid congestive collapse in a network.
+
 Specifications
 ======================
 
